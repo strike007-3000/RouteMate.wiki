@@ -1,4 +1,4 @@
-# RouteMate Engineering Wiki 🛠️
+
 
 Deep-dive documentation for RouteMate Architecture.
 
